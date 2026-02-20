@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InkDark Tattoo Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .hero-background {
+            background-image: url('scr/img/portada.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+
+  <header class="bg-gray-800 p-4 shadow-lg fixed w-full z-10 top-0 left-0">
+    <nav class="container mx-auto flex justify-between items-center">
+        <a href="#inicio" class="text-3xl font-extrabold text-red-500 hover:text-red-400 transition duration-300">InkDark</a>
+        <ul class="flex space-x-8">
+            <li><a href="#inicio" class="text-xl font-medium text-gray-200 hover:text-red-500 transition duration-300">Inicio</a></li>
+            <li><a href="#estilos" class="text-xl font-medium text-gray-200 hover:text-red-500 transition duration-300">Estilos</a></li>
+            <li><a href="#contacto" class="text-xl font-medium text-gray-200 hover:text-red-500 transition duration-300">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class=" hero-background h-screen flex items-center justify-center text-center pt-20"> <div class=" bg-black bg-opacity-10 p-8 rounded-lg max-w-2xl mx-auto">
+        <h1 class="text-6xl md:text-8xl font-extrabold text-white mb-4 leading-tight">InkDark</h1>
+        <p class="text-2xl md:text-3xl text-red-400 font-medium italic">Donde la tinta cobra vida y tu historia se tatúa.</p>
+    </div>
+</section>
+
+    <section id="estilos" class="py-16 md:py-24 container mx-auto px-4">
+        <h2 class="text-5xl font-extrabold text-center text-white mb-16">Nuestros Estilos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="scr/img/blackwork.jpeg" alt="Blackwork Tattoo" class="w-full h-72 object-cover">
+                <div class="p-6">
+                    <h3 class="text-3xl font-semibold text-red-400 mb-3">Blackwork</h3>
+                    <p class="text-gray-300 text-lg">Diseños audaces y gráficos, predominantemente en tinta negra, que van desde patrones abstractos hasta ilustraciones detalladas.</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="scr/img/realismo.jpg" alt="Realismo Tattoo" class="w-full h-72 object-cover">
+                <div class="p-6">
+                    <h3 class="text-3xl font-semibold text-red-400 mb-3">Realismo</h3>
+                    <p class="text-gray-300 text-lg">Capturamos la esencia de fotografías o la vida real con asombroso detalle y profundidad, haciendo que cada pieza cobre vida.</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="scr/img/acuarela.jpg" alt="Acuarela Tattoo" class="w-full h-72 object-cover">
+                <div class="p-6">
+                    <h3 class="text-3xl font-semibold text-red-400 mb-3">Acuarela</h3>
+                    <p class="text-gray-300 text-lg">Tatuajes vibrantes que imitan la fluidez y los colores mezclados de las pinturas de acuarela, creando un efecto artístico único.</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="scr/img/oldschool.jpg" alt="Tradicional Tattoo" class="w-full h-72 object-cover">
+                <div class="p-6">
+                    <h3 class="text-3xl font-semibold text-red-400 mb-3">Tradicional (Old School)</h3>
+                    <p class="text-gray-300 text-lg">Diseños clásicos con líneas gruesas y colores sólidos, como anclas, rosas y águilas, que nunca pasan de moda.</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+                <img src="scr/img/geometrico.jpeg" alt="Geométrico Tattoo" class="w-full h-72 object-cover">
+                <div class="p-6">
+                    <h3 class="text-3xl font-semibold text-red-400 mb-3">Geométrico</h3>
+                    <p class="text-gray-300 text-lg">Formas, líneas y patrones precisos que crean composiciones visualmente impactantes y abstractas.</p>
+                </div>
+            </div>
+            <div class="bg-gray-800 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out">
+              <img src="scr/img/fineline.jpg" alt="Geométrico Tattoo" class="w-full h-72 object-cover">
+              <div class="p-6">
+                  <h3 class="text-3xl font-semibold text-red-400 mb-3">Fineline</h3>
+                  <p class="text-gray-300 text-lg">Líneas finas y delicadas, creando tatuajes minimalistas y sutiles</p>
+              </div>
+          </div>
+        </div>
+    </section>
+
+
+    <section id="contacto" class="py-16 md:py-24 bg-gray-800">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <h2 class="text-5xl font-extrabold text-center text-white mb-12">Agenda tu Cita</h2>
+            <form action="#" method="POST" class="bg-gray-900 p-8 rounded-lg shadow-xl border border-gray-700">
+                <div class="mb-6">
+                    <label for="nombre" class="block text-gray-300 text-lg font-medium mb-2">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" class="w-full p-4 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:border-red-500 transition duration-300" placeholder="Tu Nombre" required>
+                </div>
+                <div class="mb-6">
+                    <label for="email" class="block text-gray-300 text-lg font-medium mb-2">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" class="w-full p-4 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:border-red-500 transition duration-300" placeholder="tu@ejemplo.com" required>
+                </div>
+                <div class="mb-6">
+                    <label for="telefono" class="block text-gray-300 text-lg font-medium mb-2">Número de Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" class="w-full p-4 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:border-red-500 transition duration-300" placeholder="+123 456 7890">
+                </div>
+                <div class="mb-6">
+                    <label for="mensaje" class="block text-gray-300 text-lg font-medium mb-2">Describe tu Idea de Tatuaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" class="w-full p-4 bg-gray-700 border border-gray-600 rounded-md text-white focus:outline-none focus:border-red-500 transition duration-300" placeholder="Cuéntanos tu visión, tamaño, ubicación y estilo preferido..." required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-6 rounded-md text-xl transition duration-300 ease-in-out transform hover:scale-105">
+                    Enviar Consulta
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 py-8 text-center text-gray-500 text-lg border-t border-gray-700">
+        <p>&copy; 2025 InkDark Tattoo Studio. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
